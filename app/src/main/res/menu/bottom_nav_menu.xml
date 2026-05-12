@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_home"
+        android:contentDescription="@string/nav_home" />
+
+    <item
+        android:id="@+id/harvestFragment"
+        android:icon="@drawable/ic_harvest"
+        android:title="@string/nav_harvest"
+        android:contentDescription="@string/nav_harvest" />
+
+    <item
+        android:id="@+id/gradingFragment"
+        android:icon="@drawable/ic_ai_grade"
+        android:title="@string/nav_grade"
+        android:contentDescription="@string/nav_grade" />
+
+    <item
+        android:id="@+id/stockFragment"
+        android:icon="@drawable/ic_stock"
+        android:title="@string/nav_stock"
+        android:contentDescription="@string/nav_stock" />
+
+    <item
+        android:id="@+id/moreFragment"
+        android:icon="@drawable/ic_more"
+        android:title="@string/nav_more"
+        android:contentDescription="@string/nav_more" />
+
+</menu>

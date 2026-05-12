@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">ಜೇನು-ಗುಂಪು</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ಮನೆ</string>
+    <string name="nav_harvest">ಸಂಗ್ರಹ</string>
+    <string name="nav_grade">ದರ್ಜೆ</string>
+    <string name="nav_stock">ದಾಸ್ತಾನು</string>
+    <string name="nav_more">ಹೆಚ್ಚು</string>
+
+    <!-- Home -->
+    <string name="good_morning">ಶುಭೋದಯ 🌅</string>
+    <string name="good_afternoon">ಶುಭ ಮಧ್ಯಾಹ್ನ ☀️</string>
+    <string name="good_evening">ಶುಭ ಸಂಜೆ 🌙</string>
+    <string name="total_stock">ಒಟ್ಟು ದಾಸ್ತಾನು</string>
+    <string name="total_harvests">ಸಂಗ್ರಹಗಳು</string>
+    <string name="collective">ಸಮೂಹ</string>
+    <string name="quick_actions">ತ್ವರಿತ ಕ್ರಿಯೆಗಳು</string>
+    <string name="add_harvest">ಸಂಗ್ರಹ ಸೇರಿಸಿ</string>
+    <string name="grade_honey">ಜೇನು ದರ್ಜೆ</string>
+    <string name="market_prices">ಮಾರುಕಟ್ಟೆ ಬೆಲೆ</string>
+    <string name="batch_tracker">ಬ್ಯಾಚ್ ಟ್ರ್ಯಾಕರ್</string>
+    <string name="profit_calc">ಲಾಭ ಲೆಕ್ಕಾಚಾರ</string>
+
+    <!-- Harvest -->
+    <string name="harvest_log">ಸಂಗ್ರಹ ದಾಖಲೆ</string>
+    <string name="no_harvests">ಇನ್ನೂ ಸಂಗ್ರಹಗಳಿಲ್ಲ.\n+ ಒತ್ತಿ ಮೊದಲ ಸಂಗ್ರಹ ಸೇರಿಸಿ.</string>
+    <string name="edit_harvest">ಸಂಗ್ರಹ ಸಂಪಾದಿಸಿ</string>
+    <string name="harvest_deleted">ಸಂಗ್ರಹ ಅಳಿಸಲಾಗಿದೆ</string>
+    <string name="quantity_kg">ಪ್ರಮಾಣ (ಕಿ.ಗ್ರಾ)</string>
+    <string name="floral_source">ಹೂವಿನ ಮೂಲ</string>
+    <string name="notes">ಟಿಪ್ಪಣಿಗಳು (ಐಚ್ಛಿಕ)</string>
+    <string name="harvests">ಸಂಗ್ರಹಗಳು</string>
+    <string name="fetching_location">ಸ್ಥಳ ಪಡೆಯಲಾಗುತ್ತಿದೆ…</string>
+    <string name="open_in_maps">ನಕ್ಷೆಯಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+
+    <!-- Grading -->
+    <string name="capture_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="analyze">AI ನೊಂದಿಗೆ ವಿಶ್ಲೇಷಿಸಿ</string>
+    <string name="retake">ಮತ್ತೆ ತೆಗೆಯಿರಿ</string>
+    <string name="analyzing">ಜೇನು ವಿಶ್ಲೇಷಣೆ ನಡೆಯುತ್ತಿದೆ…</string>
+    <string name="grade_result">ದರ್ಜೆ ಫಲಿತಾಂಶ</string>
+    <string name="moisture">ತೇವಾಂಶ: </string>
+    <string name="offline_grading_notice">⚠ ಆಫ್‌ಲೈನ್ ಮೌಲ್ಯಮಾಪನ — AI ದರ್ಜೆಗಾಗಿ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="captured_honey_image">ಸೆರೆಹಿಡಿದ ಜೇನಿನ ಚಿತ್ರ</string>
+    <string name="camera_permission_required">ಜೇನು ದರ್ಜೆಗೆ ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ಅಗತ್ಯ</string>
+    <string name="upload_photo">ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="gallery">ಗ್ಯಾಲರಿ</string>
+
+    <!-- Price -->
+    <string name="retail_price">ಚಿಲ್ಲರೆ ಬೆಲೆ</string>
+    <string name="wholesale_price">ಸಗಟು ಬೆಲೆ</string>
+    <string name="price_surge_alert">⚠ ಬೆಲೆ ಏರಿಕೆ: ಚಿಲ್ಲರೆ &gt; ಸಗಟು × 1.5!</string>
+    <string name="no_price_data">ಬೆಲೆ ಮಾಹಿತಿ ಇಲ್ಲ. ರಿಫ್ರೆಶ್ ಮಾಡಿ.</string>
+    <string name="price_trend_7days">7-ದಿನ ಬೆಲೆ ಟ್ರೆಂಡ್</string>
+
+    <!-- Batch -->
+    <string name="no_batches">ಇನ್ನೂ ಬ್ಯಾಚ್‌ಗಳಿಲ್ಲ.</string>
+    <string name="scan_qr">QR ಸ್ಕ್ಯಾನ್</string>
+    <string name="view_qr">QR ನೋಡಿ</string>
+    <string name="qr_code">QR ಕೋಡ್</string>
+    <string name="scan_qr_hint">ಜೇನು-ಗುಂಪು QR ಕೋಡ್‌ಗೆ ಕ್ಯಾಮೆರಾ ಗುರಿಯಿಡಿ</string>
+    <string name="batch_found">ಬ್ಯಾಚ್ ಕಂಡಿದೆ:</string>
+
+    <!-- Stock -->
+    <string name="collective_stock">ಸಮೂಹ ದಾಸ್ತಾನು</string>
+    <string name="add_member">ಸದಸ್ಯ ಸೇರಿಸಿ</string>
+    <string name="edit_member">ಸದಸ್ಯ ಸಂಪಾದಿಸಿ</string>
+    <string name="no_members">ಇನ್ನೂ ಸದಸ್ಯರಿಲ್ಲ.\n+ ಒತ್ತಿ ಸದಸ್ಯರನ್ನು ಸೇರಿಸಿ.</string>
+    <string name="members">ಸದಸ್ಯರು</string>
+    <string name="hunters">ಬೇಟೆಗಾರರು</string>
+    <string name="leaders">ನಾಯಕರು</string>
+    <string name="member_name">ಸದಸ್ಯ ಹೆಸರು</string>
+    <string name="phone_number">ದೂರವಾಣಿ ಸಂಖ್ಯೆ</string>
+    <string name="hunter">ಜೇನು ಬೇಟೆಗಾರ</string>
+    <string name="group_leader">ಗುಂಪಿನ ನಾಯಕ</string>
+
+    <!-- Profit -->
+    <string name="sale_price_per_kg">ಮಾರಾಟ ಬೆಲೆ/ಕಿ.ಗ್ರಾ</string>
+    <string name="filtering_cost">ಶೋಧನಾ ವೆಚ್ಚ</string>
+    <string name="packaging_cost">ಪ್ಯಾಕೇಜಿಂಗ್ ವೆಚ್ಚ</string>
+    <string name="transport_cost">ಸಾರಿಗೆ ವೆಚ್ಚ</string>
+    <string name="calculate">ಲಾಭ ಲೆಕ್ಕ ಹಾಕಿ</string>
+    <string name="gross_revenue">ಒಟ್ಟು ಆದಾಯ</string>
+    <string name="total_costs">ಒಟ್ಟು ವೆಚ್ಚ</string>
+    <string name="net_profit">ನಿವ್ವಳ ಲಾಭ</string>
+    <string name="profit">ಲಾಭ</string>
+    <string name="costs">ವೆಚ್ಚಗಳು</string>
+
+    <!-- Settings -->
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="language">ಭಾಷೆ / Language</string>
+    <string name="dark_mode">ಡಾರ್ಕ್ ಮೋಡ್</string>
+    <string name="about_app">ಜೇನು-ಗುಂಪು ಬಗ್ಗೆ</string>
+    <string name="about_message">ಜೇನು-ಗುಂಪು ಜೇನು ಸಮೂಹಗಳಿಗೆ ಸಂಗ್ರಹ ದಾಖಲಿಸಲು, ಜೇನು ದರ್ಜೆ ಮಾಡಲು, ಬ್ಯಾಚ್‌ಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಲು ಮತ್ತು ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳನ್ನು ನೋಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.</string>
+    <string name="help">ಸಹಾಯ ಮತ್ತು ಬೆಂಬಲ</string>
+    <string name="help_coming_soon">ಸಹಾಯ ಮತ್ತು ಬೆಂಬಲ ವಿಷಯವು ಮುಂದಿನ ನವೀಕರಣದಲ್ಲಿ ಲಭ್ಯವಾಗುತ್ತದೆ.</string>
+    <string name="privacy">ಗೌಪ್ಯತಾ ನೀತಿ</string>
+    <string name="privacy_coming_soon">ಗೌಪ್ಯತಾ ನೀತಿ ಮುಂದಿನ ನವೀಕರಣದಲ್ಲಿ ಲಭ್ಯವಾಗುತ್ತದೆ.</string>
+
+    <!-- Common -->
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="cancel">ರದ್ದು</string>
+    <string name="done">ಮುಗಿದಿದೆ</string>
+    <string name="edit">ಸಂಪಾದಿಸಿ</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+    <string name="undo">ರದ್ದು ಮಾಡಿ</string>
+    <string name="offline_mode">📴 ಆಫ್‌ಲೈನ್ ಮೋಡ್ — ಕೆಲ ವೈಶಿಷ್ಟ್ಯಗಳು ಸೀಮಿತ</string>
+</resources>

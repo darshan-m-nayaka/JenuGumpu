@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.jenugumpu.app.presentation.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action android:id="@+id/action_home_to_harvest" app:destination="@id/harvestFragment" />
+        <action android:id="@+id/action_home_to_grading" app:destination="@id/gradingFragment" />
+        <action android:id="@+id/action_home_to_price" app:destination="@id/priceFragment" />
+        <action android:id="@+id/action_home_to_batch" app:destination="@id/batchFragment" />
+        <action android:id="@+id/action_home_to_profit" app:destination="@id/profitFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/harvestFragment"
+        android:name="com.jenugumpu.app.presentation.harvest.HarvestFragment"
+        android:label="Harvest"
+        tools:layout="@layout/fragment_harvest" />
+
+    <fragment
+        android:id="@+id/gradingFragment"
+        android:name="com.jenugumpu.app.presentation.grading.GradingFragment"
+        android:label="Grade Honey"
+        tools:layout="@layout/fragment_grading" />
+
+    <fragment
+        android:id="@+id/priceFragment"
+        android:name="com.jenugumpu.app.presentation.price.PriceFragment"
+        android:label="Prices"
+        tools:layout="@layout/fragment_price" />
+
+    <fragment
+        android:id="@+id/stockFragment"
+        android:name="com.jenugumpu.app.presentation.stock.StockFragment"
+        android:label="Stock"
+        tools:layout="@layout/fragment_stock" />
+
+    <fragment
+        android:id="@+id/batchFragment"
+        android:name="com.jenugumpu.app.presentation.batch.BatchFragment"
+        android:label="Batches"
+        tools:layout="@layout/fragment_batch" />
+
+    <fragment
+        android:id="@+id/profitFragment"
+        android:name="com.jenugumpu.app.presentation.profit.ProfitFragment"
+        android:label="Profit"
+        tools:layout="@layout/fragment_profit" />
+
+    <fragment
+        android:id="@+id/moreFragment"
+        android:name="com.jenugumpu.app.presentation.more.MoreFragment"
+        android:label="More"
+        tools:layout="@layout/fragment_more" />
+
+</navigation>

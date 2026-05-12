@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors - Honey Theme -->
+    <color name="honey_amber">#F59E0B</color>
+    <color name="honey_dark">#B45309</color>
+    <color name="honey_light">#FDE68A</color>
+    <color name="honey_pale">#FFFBEB</color>
+
+    <!-- Material 3 Colors -->
+    <color name="primary">#F59E0B</color>
+    <color name="primary_variant">#D97706</color>
+    <color name="secondary">#065F46</color>
+    <color name="secondary_variant">#047857</color>
+    <color name="error">#DC2626</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#FFF8F0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F9FAFB</color>
+
+    <!-- Text Colors -->
+    <color name="on_background">#1C1917</color>
+    <color name="on_surface">#1C1917</color>
+    <color name="on_surface_secondary">#6B7280</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+
+    <!-- Status / Utility -->
+    <color name="divider">#E5E7EB</color>
+    <color name="offline_banner">#EF4444</color>
+    <color name="warning_color">#D97706</color>
+    <color name="warning_bg">#FEF3C7</color>
+
+    <!-- Navigation -->
+    <color name="nav_item_selected">#F59E0B</color>
+    <color name="nav_item_unselected">#9CA3AF</color>
+
+    <!-- Grade Colors -->
+    <color name="grade_a">#10B981</color>
+    <color name="grade_b">#F59E0B</color>
+    <color name="grade_c">#EF4444</color>
+
+    <!-- Profit Colors -->
+    <color name="profit_positive">#10B981</color>
+    <color name="profit_negative">#EF4444</color>
+    <color name="green_profit">#10B981</color>
+</resources>
